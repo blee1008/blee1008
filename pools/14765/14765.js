@@ -1,0 +1,19 @@
+window.CPPool14765Init = function() { cp.model['14765Data']={
+};cp.poolSlideResources['pool14765']={
+};
+cp.poolSlideVideoResources['pool14765']={
+};
+cp.model.data['14765']={
+pqs:[],
+gqs:[],
+sqs:[],
+rgqs:[],
+rsqs:[],
+hasCC:true
+};
+cp.poolResources["14765Images"]=[];
+cp.poolResources["14765Videos"]=[
+];
+cp.poolResources["14765SlideVideos"]=[
+];
+}
